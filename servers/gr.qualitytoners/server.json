@@ -1,0 +1,25 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "gr.qualitytoners/public",
+  "title": "QualityToners.gr - Printer Toners, Inks & Drums (Greece)",
+  "description": "Search printer toners, inks & drums in Greece: live EUR prices incl. VAT, 1-click cart links.",
+  "version": "1.0.1",
+  "websiteUrl": "https://qualitytoners.gr/",
+  "repository": {
+    "url": "https://github.com/valavanis/ergonet-mcp-servers",
+    "source": "github",
+    "subfolder": "servers/gr.qualitytoners"
+  },
+  "icons": [
+    {
+      "src": "https://qualitytoners.gr/images/logos/8/logoQualityToners_classic.png",
+      "mimeType": "image/png"
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://qualitytoners.gr/mcp/public"
+    }
+  ]
+}
